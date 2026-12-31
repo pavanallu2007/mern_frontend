@@ -1,0 +1,15 @@
+CSS - cascadind  style sheet
+    - used to style the html components
+
+Syntax :
+ attributename : value
+ color : red
+ background-color:blue
+       (if attribute name multi word given - inbetween)
+
+Types of CSS implementation:
+  -inline css
+  -internal css
+  -external css
+
+

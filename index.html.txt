@@ -104,4 +104,19 @@ form tags:-
 
 required => the field is mandatory
 
-disabled =>
+disabled => The disabled attribute is used to make an HTML element inactive so 
+            that users cannot click, edit, or interact with it.
+
+html5 tags - HTML5 tags are used to define the structure and content of a webpage.
+
+| HTML5 Tag      | Definition                                              |
+| -------------- | ------------------------------------------------------- |
+| `<header>`     | Defines the header section of a webpage.                |
+| `<nav>`        | Defines navigation links.                               |
+| `<main>`       | Defines the main content of a webpage.                  |
+| `<section>`    | Defines a section of related content.                   |
+| `<article>`    | Defines independent, self-contained content.            |
+| `<aside>`      | Defines additional content related to the main content. |
+| `<figure>`     | Defines images, diagrams or illustrations.              |
+| `<figcaption>` | Defines a caption for a figure.                         |
+| `<footer>`     | Defines the footer section of a webpage.                |
